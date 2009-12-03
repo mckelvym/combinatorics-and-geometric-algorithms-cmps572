@@ -27,5 +27,17 @@
             id="ConvexHullGUI.view">
       </view>
    </extension>
+   <extension
+         id="product"
+         point="org.eclipse.core.runtime.products">
+      <product
+            application="ConvexHullGUI.application"
+            name="ConvexHullGUI">
+         <property
+               name="appName"
+               value="ConvexHullGUI">
+         </property>
+      </product>
+   </extension>
 
 </plugin>
